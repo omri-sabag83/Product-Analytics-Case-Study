@@ -9,7 +9,7 @@ README and understand it in about 3 minutes. Full process and scope decisions: `
 **Dataset: OULAD** (Open University Learning Analytics Dataset). Real, released under a license
 (Creative Commons Attribution 4.0) that permits free reuse as long as the source is credited.
 It's an education platform, not SaaS, and it has **no monetization** — `final_result` (Pass/Distinction
-vs Fail/Withdrawn) stands in as a labelled **value-outcome proxy**, never called revenue. See
+vs. Fail/Withdrawn) stands in as a labelled **value-outcome proxy**, never called revenue. See
 `data/README.md` for the full disclosure and `ADR.md` for the dataset-selection reasoning.
 
 ## Environment — do not install without asking
